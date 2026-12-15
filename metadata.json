@@ -1,0 +1,6 @@
+{
+  "name": "Hello World",
+  "description": "Элегантное минималистичное приложение Hello World с переключением языков и тем.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
